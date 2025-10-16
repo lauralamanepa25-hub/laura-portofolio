@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio — Laura Lamanepa</title>
+
+    <!-- Fonts & Icons -->
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Replace yourkitid.js with your Font Awesome kit or use CDN icons -->
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="nav">
+      <div class="container nav-inner">
+        <div class="brand">
+          <a href="#home" class="brand-link">LAURA LAMANEPA</a>
+          <button
+            id="nav-toggle"
+            class="nav-toggle"
+            aria-label="Toggle navigation"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+        <nav id="nav-menu" class="nav-menu" aria-label="Main navigation">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HOME / HERO -->
+    <main>
+      <section class="hero-section" id="home">
+        <!-- Dekorasi Sparkle -->
+        <div class="sparkle"></div>
+        <div class="sparkle sparkle2"></div>
+        <div class="sparkle sparkle3"></div>
+
+        <!-- Dekorasi Shape Melayang -->
+        <div class="float-shape shape1"></div>
+        <div class="float-shape shape2"></div>
+        <div class="float-shape shape3"></div>
+
+        <div class="hero-container">
+          <div class="hero-photo">
+            <img src="assets/FotoProfil.jpg" alt="Foto Profil" />
+          </div>
+          <div class="hero-text">
+            <h1>Laura Lamanepa ✨</h1>
+            <h3>Information System — UNDIKSHA</h3>
+            <p>"Learn, Create, and Inspire through Technology."</p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-dark">Lihat Proyek</a>
+              <a href="#contact" class="btn btn-outline">Hubungi</a>
+              <a href="CV_Laura.pdf" class="btn btn-dark" download>Unduh CV</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider"></div>
+
+      <!-- ABOUT -->
+      <section id="about" class="section fade-up">
+        <div class="container about-grid">
+          <img src="assets/AboutFoto.jpg" alt="About Laura" class="about-img" />
+          <div>
+            <h2>About Me</h2>
+            <p class="lead">
+              I am an Information Systems student at UNDIKSA, passionate about
+              web design, app development, and artificial intelligence
+              technology.
+            </p>
+            <p>
+              <strong>Hobbies:</strong> Design, Coding, Reading, Music,
+              Traveling, and Photography.
+            </p>
+            <p class="muted small">
+              Actively collaborates and always strives to deliver creative,
+              neat, and professional results.
+            </p>
+          </div>
+          <div class="about-card">
+            <img src="abstract-line.svg" alt="" class="accent-line" />
+            <div class="content">
+              <!-- Foto dan teks About Me -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title glow">My Projects</h2>
+
+      <div class="project-card">
+        <a href="https://laura-portofolio.netlify.app" target="_blank">
+          <img src="assets/project1-preview.jpg" alt="Portfolio Website" />
+          <div class="project-info">
+            <h3>Portfolio Website</h3>
+            <p>
+              Personal portfolio with elegant scroll and interactive design.
+            </p>
+          </div>
+        </a>
+      </div>
+
+      <div class="project-card">
+        <a href="https://laura-scrabook.netlify.app" target="_blank">
+          <img src="assets/project2-preview.jpg" alt="Digital Scrapbook" />
+          <div class="project-info">
+            <h3>Digital Scrapbook</h3>
+            <p>
+              Interactive scrapbook with drag & drop, autosave, and export
+              features.
+            </p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="education-section">
+      <h2>Education</h2>
+      <div class="education-list">
+        <div class="edu-card">
+          <h3><strong>Ganesha University of Education</strong></h3>
+          <p>Information System (2021 — Present)</p>
+        </div>
+        <div class="edu-card">
+          <h3><strong>East Adonara State Senior High School 1</strong></h3>
+          <p>Science (2018 — 2021)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="certificates-section">
+      <h2>Certificates</h2>
+      <div class="certificates-list">
+        <div class="certificate-card">
+          <img src="assets/Sertifikat1.jpg" alt="Sertifikat Java" />
+          <h3>Programming with Java</h3>
+          <p>dicoding Academy — 2025</p>
+        </div>
+        <div class="certificate-card">
+          <img src="assets/Sertifikat2.jpg" alt="Sertifikat Manajemen Proyek" />
+          <h3>Fundamentals of Project Management</h3>
+          <p>dicoding Academy — 2025</p>
+        </div>
+        <div class="certificate-card">
+          <img src="assets/Sertifikat3.jpg" alt="Sertifikat C" />
+          <h3>Programming with C</h3>
+          <p>dicoding Academy — 2025</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+      <h2>Skills</h2>
+      <div class="skill">
+        <span>HTML</span>
+        <div class="progress">
+          <div class="progress-bar" data-skill="90"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>CSS</span>
+        <div class="progress">
+          <div class="progress-bar" data-skill="85"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>JavaScript</span>
+        <div class="progress">
+          <div class="progress-bar" data-skill="75"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Python</span>
+        <div class="progress">
+          <div class="progress-bar" data-skill="70"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>SQL</span>
+        <div class="progress">
+          <div class="progress-bar" data-skill="65"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <span>Canva</span>
+        <div class="progress">
+          <div class="progress-bar" data-skill="80"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <h2>Contact Me</h2>
+      <p>
+        Interested in collaborating or just want to say hi? Feel free to contact
+        me through the form below or via my social media.
+      </p>
+
+      <div class="contact-container">
+        <!-- Kiri: ikon media sosial -->
+        <div class="contact-info">
+          <h3>Connect with Me</h3>
+          <hr />
+          <div class="social-icons">
+            <a href="lauralamanepa25@gmail.com" title="Kirim Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://github.com/" title="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/lauralamanepa/"
+              title="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="https://instagram/rlaurra/" title="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kanan: form kontak -->
+        <form class="contact-form">
+          <input type="text" placeholder="Nama Anda" required />
+          <input type="email" placeholder="Email Anda" required />
+          <textarea placeholder="Pesan..." required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2025 Laura Olivia Sutarni Lamanepa. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Fungsi untuk scroll galeri
+      const gallery = document.getElementById("photoGallery");
+      const leftArrow = document.querySelector(".arrow.left");
+      const rightArrow = document.querySelector(".arrow.right");
+
+      const scrollAmount = 350;
+
+      leftArrow.addEventListener("click", () => {
+        gallery.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+      });
+
+      rightArrow.addEventListener("click", () => {
+        gallery.scrollBy({ left: scrollAmount, behavior: "smooth" });
+      });
+
+      // Sparkle animation
+      const sparkleCanvas = document.createElement("canvas");
+      const container = document.querySelector("#sparkleCanvas");
+      container.appendChild(sparkleCanvas);
+      const ctx = sparkleCanvas.getContext("2d");
+
+      let width, height;
+      function resizeCanvas() {
+        width = sparkleCanvas.width = container.offsetWidth;
+        height = sparkleCanvas.height = container.offsetHeight;
+      }
+      window.addEventListener("resize", resizeCanvas);
+      resizeCanvas();
+
+      const sparkles = Array.from({ length: 80 }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        size: Math.random() * 2 + 1,
+        speedX: (Math.random() - 0.5) * 0.3,
+        speedY: (Math.random() - 0.5) * 0.3,
+        opacity: Math.random() * 0.6 + 0.2,
+      }));
+
+      function drawSparkles() {
+        ctx.clearRect(0, 0, width, height);
+        sparkles.forEach((s) => {
+          ctx.beginPath();
+          const gradient = ctx.createRadialGradient(
+            s.x,
+            s.y,
+            0,
+            s.x,
+            s.y,
+            s.size * 3
+          );
+          gradient.addColorStop(0, `rgba(255, 215, 0, ${s.opacity})`);
+          gradient.addColorStop(1, "rgba(255, 215, 0, 0)");
+          ctx.fillStyle = gradient;
+          ctx.arc(s.x, s.y, s.size * 3, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Update posisi
+          s.x += s.speedX;
+          s.y += s.speedY;
+
+          if (s.x < 0) s.x = width;
+          if (s.x > width) s.x = 0;
+          if (s.y < 0) s.y = height;
+          if (s.y > height) s.y = 0;
+        });
+
+        requestAnimationFrame(drawSparkles);
+      }
+
+      drawSparkles();
+    </script>
+
+    <script>
+      const gallery = document.getElementById("photoGallery");
+      const leftArrow = document.querySelector(".arrow.left");
+      const rightArrow = document.querySelector(".arrow.right");
+
+      const scrollAmount = 350; // jarak geser per klik
+
+      leftArrow.addEventListener("click", () => {
+        gallery.scrollBy({
+          left: -scrollAmount,
+          behavior: "smooth",
+        });
+      });
+
+      rightArrow.addEventListener("click", () => {
+        gallery.scrollBy({
+          left: scrollAmount,
+          behavior: "smooth",
+        });
+      });
+    </script>
+  </body>
+</html>
